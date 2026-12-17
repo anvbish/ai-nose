@@ -16,3 +16,4 @@ packaging
 setuptools
 Pillow
 streamlit
+pyarrow<18
